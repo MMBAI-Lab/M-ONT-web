@@ -43,7 +43,7 @@ The site is served from the custom domain **https://www.m-ont.org/** — see [`p
 /speakers/              19 confirmed speakers with photo, affiliation, flag, talk title
 /venue/                 Facultad de Ciencias venue, travel, Montevideo & Uruguay tourism
 /registration/          How to apply, fees, deadlines, fellowships
-/sponsors/              Main organizers (OTS, ICGEB) and other sponsors
+/sponsors/              OTS Regional Delivery Grant, main sponsor (ICGEB) and others
 /contact/               Organizing committee
 /es/...                 Spanish mirror of every route above
 ```

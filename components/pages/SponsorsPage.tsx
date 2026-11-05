@@ -45,13 +45,37 @@ export default function SponsorsPage({ lang }: { lang: Lang }) {
           </h1>
         </FadeIn>
 
+        <FadeIn delay={0.05}>
+          <a
+            href={sponsors.grant.url}
+            target="_blank"
+            rel="noreferrer"
+            className="mt-14 flex flex-col items-center gap-6 rounded-xl border border-border bg-bg p-8 text-center transition hover:border-accent md:p-10"
+          >
+            <Image
+              src={asset(`/figures/${sponsors.grant.logo}`)}
+              alt={`${sponsors.grant.name} — Regional Delivery`}
+              width={2541}
+              height={600}
+              className="h-auto w-full max-w-[520px]"
+            />
+            <p className="max-w-2xl text-sm leading-relaxed text-muted md:text-base">
+              {isEs
+                ? "M-ONT cuenta con el patrocinio de una Regional Delivery Grant de la Oligonucleotide Therapeutics Society (OTS)."
+                : "M-ONT is sponsored by a Regional Delivery Grant from the Oligonucleotide Therapeutics Society (OTS)."}
+            </p>
+          </a>
+        </FadeIn>
+
         <FadeIn delay={0.08}>
           <h2 className="mt-14 mb-6 text-xs font-semibold uppercase tracking-[0.25em] text-subtle">
             {isEs ? "Sponsors principales" : "Main sponsors"}
           </h2>
-          <div className="grid gap-5 sm:grid-cols-2">
+          <div className="flex flex-wrap justify-center gap-5">
             {sponsors.main.map((s) => (
-              <SponsorCard key={s.short} s={s} />
+              <div key={s.short} className="w-full sm:w-[calc(50%-0.625rem)]">
+                <SponsorCard s={s} />
+              </div>
             ))}
           </div>
         </FadeIn>

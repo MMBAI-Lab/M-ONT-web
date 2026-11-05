@@ -11,7 +11,7 @@ const HOME_SPONSOR_SHORTS = ["OTS", "ICGEB", "UdelaR", "IPMon"];
 
 export default function SponsorsSection({ lang }: { lang: Lang }) {
   const c = HOME[lang];
-  const allSponsors = [...sponsors.main, ...(sponsors.other as Sponsor[])];
+  const allSponsors = [sponsors.grant, ...sponsors.main, ...(sponsors.other as Sponsor[])];
   const homeSponsors = HOME_SPONSOR_SHORTS
     .map((short) => allSponsors.find((s) => s.short === short))
     .filter((s): s is Sponsor => s !== undefined);
@@ -48,7 +48,9 @@ export default function SponsorsSection({ lang }: { lang: Lang }) {
                 ) : (
                   <span className="font-serif text-2xl font-bold text-accent">{s.short}</span>
                 )}
-                <span className="text-xs leading-relaxed text-muted">{s.name}</span>
+                <span className="max-w-[240px] text-xs leading-relaxed text-muted">
+                  {s.short === sponsors.grant.short ? c.sponsors_grant_caption : s.name}
+                </span>
               </a>
             </FadeIn>
           ))}

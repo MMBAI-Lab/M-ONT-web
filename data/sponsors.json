@@ -1,11 +1,11 @@
 {
+  "grant": {
+    "name": "Oligonucleotide Therapeutics Society",
+    "short": "OTS",
+    "url": "https://www.oligotherapeutics.org",
+    "logo": "OTS_Logo_Horiz.jpg"
+  },
   "main": [
-    {
-      "name": "Oligonucleotide Therapeutics Society",
-      "short": "OTS",
-      "url": "https://www.oligotherapeutics.org",
-      "logo": "OTS_logo.png"
-    },
     {
       "name": "International Centre for Genetic Engineering and Biotechnology",
       "short": "ICGEB",

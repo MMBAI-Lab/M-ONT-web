@@ -26,6 +26,7 @@ export type HomeContent = {
   committee_international: string;
   sponsors_eyebrow: string;
   sponsors_title: string;
+  sponsors_grant_caption: string;
   abstracts_eyebrow: string;
   abstracts_title: string;
   abstracts_body: string;
@@ -78,6 +79,7 @@ const en: HomeContent = {
   committee_international: "International",
   sponsors_eyebrow: "Main Sponsors and Organizers",
   sponsors_title: "Institutions that make M-ONT possible.",
+  sponsors_grant_caption: "Sponsored by a Regional Delivery Grant from the Oligonucleotide Therapeutics Society",
   abstracts_eyebrow: "Participate",
   abstracts_title: "Register, submit an abstract, apply for a fellowship.",
   abstracts_body:
@@ -132,6 +134,7 @@ const es: HomeContent = {
   committee_international: "Internacional",
   sponsors_eyebrow: "Sponsors Principales y Organizadores",
   sponsors_title: "Las instituciones que hacen posible M-ONT.",
+  sponsors_grant_caption: "Con el patrocinio de una Regional Delivery Grant de la Oligonucleotide Therapeutics Society",
   abstracts_eyebrow: "Participá",
   abstracts_title: "Registrate, enviá un resumen, aplicá a una beca.",
   abstracts_body:
