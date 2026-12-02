@@ -226,5 +226,17 @@
     "talk_confirmed": true,
     "photo": "VictoriaCalzada.jpg",
     "confirmed": true
+  },
+  {
+    "first": "Carla",
+    "last": "Giménez",
+    "name": "Carla Giménez",
+    "institution": "The Cell Company",
+    "country": "Argentina",
+    "iso": "ar",
+    "talk_title": "Round table: The journey from the academic lab into global biotech",
+    "talk_confirmed": true,
+    "photo": "CarlaGimenez.jpg",
+    "confirmed": true
   }
 ]
