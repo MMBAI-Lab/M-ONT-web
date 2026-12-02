@@ -4,7 +4,7 @@ Static, bilingual website for **M-ONT**, an international workshop on the chemis
 
 Organized by [DansLab (MMBAI)](https://www.danslab.xyz) at Universidad de la República, Uruguay.
 
-> The site is **live** at [www.m-ont.org](https://www.m-ont.org/) and every section has real content: the full five-day programme, 19 confirmed speakers, the organizing committee, venue and travel info, registration, and sponsors. A few slots in the programme are still marked *to be confirmed*, and the abstract/fellowship submission links are not wired up yet.
+> The site is **live** at [www.m-ont.org](https://www.m-ont.org/) and every section has real content: the full five-day programme, 18 confirmed speakers, the organizing committee, venue and travel info, registration, and sponsors. A few slots in the programme are still marked *to be confirmed*, and the abstract/fellowship submission links are not wired up yet.
 
 ## Tech stack
 
@@ -40,7 +40,7 @@ The site is served from the custom domain **https://www.m-ont.org/** — see [`p
 ```
 /                       Home — hero, about, at-a-glance, speakers, committee, sponsors, abstracts
 /programme/             Day-by-day schedule grid, Mon 22 (arrival) – Fri 26 Feb
-/speakers/              19 confirmed speakers with photo, affiliation, flag, talk title
+/speakers/              18 confirmed speakers with photo, affiliation, flag, talk title
 /venue/                 Facultad de Ciencias venue, travel, Montevideo & Uruguay tourism
 /registration/          How to apply, fees, deadlines, fellowships
 /sponsors/              OTS Regional Delivery Grant, main sponsor (ICGEB) and others
