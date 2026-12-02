@@ -32,11 +32,14 @@ function DaySlots({
   slots,
   dayIndex,
   talkLabel,
+  lectureLabel,
 }: {
-  slots: { time: string; speaker: string | null; title: string | null; type: string }[];
+  slots: { time: string; speaker: string | null; title: string | null; type: string; lecture?: boolean }[];
   dayIndex: number;
   /** "Lecture" / "Talk" (localized), prefixed to every `talk` title. */
   talkLabel: string;
+  /** Used instead of `talkLabel` for slots flagged `lecture: true`. */
+  lectureLabel: string;
 }) {
   let colorIdx = dayIndex * 3; // offset per day so colors don't repeat the same start
   return (
@@ -57,7 +60,7 @@ function DaySlots({
                 )}
                 <p className={`text-sm leading-snug ${slot.speaker ? "text-muted" : "font-medium text-ink"}`}>
                   {slot.type === "talk" && (
-                    <span className="font-semibold text-subtle">{talkLabel}: </span>
+                    <span className="font-semibold text-subtle">{slot.lecture ? lectureLabel : talkLabel}: </span>
                   )}
                   {slot.title}
                 </p>
@@ -144,6 +147,7 @@ export default function ProgrammePage({ lang }: { lang: Lang }) {
                 slots={day.slots}
                 dayIndex={di}
                 talkLabel={DAY_IDS[di] === SCHOOL_DAY_ID ? labels.lecture : labels.talk}
+                lectureLabel={labels.lecture}
               />
             </div>
           </FadeIn>

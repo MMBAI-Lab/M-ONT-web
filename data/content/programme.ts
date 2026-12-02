@@ -5,6 +5,8 @@ export type ScheduleEntry = {
   speaker: string | null;
   title: string | null;
   type: "talk" | "break" | "lunch" | "session" | "tbc";
+  /** Label this talk "Lecture" even on a workshop day (default follows the day). */
+  lecture?: boolean;
 };
 
 export type DaySchedule = {
@@ -19,6 +21,7 @@ export type DaySchedule = {
  * Prefix rendered before every `talk` title. The school day (Tuesday) uses the
  * teaching label, the three workshop days the research one — see ProgrammePage.
  * Titles in the schedule below stay clean; the prefix is added at render time.
+ * A slot can opt into the lecture label on a workshop day with `lecture: true`.
  */
 export const TALK_LABELS: Record<Lang, { lecture: string; talk: string }> = {
   en: { lecture: "Lecture", talk: "Talk" },
@@ -54,8 +57,8 @@ const en: DaySchedule[] = [
     date: "24 Feb",
     kind: "Workshop",
     slots: [
-      { time: "09:00–09:50", speaker: "Manuel de la Mata", title: "miRNAs and their degradation mechanisms", type: "talk" },
-      { time: "09:50–10:40", speaker: "Federico Ariel", title: "Long non-coding RNAs and RNAi in field crops for sustainable agriculture", type: "talk" },
+      { time: "09:00–09:50", speaker: "Manuel de la Mata", title: "miRNAs and their degradation mechanisms", type: "talk", lecture: true },
+      { time: "09:50–10:40", speaker: "Federico Ariel", title: "Long non-coding RNAs and RNAi in field crops for sustainable agriculture", type: "talk", lecture: true },
       { time: "10:40–11:10", speaker: null, title: "Coffee break", type: "break" },
       { time: "11:10–12:00", speaker: "Rodrigo Galindo-Murillo", title: "Molecular Modeling of Antisense Oligonucleotide Analogs", type: "talk" },
       { time: "12:00–13:30", speaker: null, title: "Lunch", type: "lunch" },
@@ -126,8 +129,8 @@ const es: DaySchedule[] = [
     date: "24 feb",
     kind: "Workshop",
     slots: [
-      { time: "09:00–09:50", speaker: "Manuel de la Mata", title: "miRNAs y sus mecanismos de degradación", type: "talk" },
-      { time: "09:50–10:40", speaker: "Federico Ariel", title: "ARN largos no codificantes y RNAi en cultivos para agricultura sostenible", type: "talk" },
+      { time: "09:00–09:50", speaker: "Manuel de la Mata", title: "miRNAs y sus mecanismos de degradación", type: "talk", lecture: true },
+      { time: "09:50–10:40", speaker: "Federico Ariel", title: "ARN largos no codificantes y RNAi en cultivos para agricultura sostenible", type: "talk", lecture: true },
       { time: "10:40–11:10", speaker: null, title: "Pausa café", type: "break" },
       { time: "11:10–12:00", speaker: "Rodrigo Galindo-Murillo", title: "Modelado molecular de análogos de oligonucleótidos antisentido", type: "talk" },
       { time: "12:00–13:30", speaker: null, title: "Almuerzo", type: "lunch" },
