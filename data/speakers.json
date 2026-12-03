@@ -232,11 +232,23 @@
     "last": "Giménez",
     "name": "Carla Giménez",
     "institution": "The Cell Company",
-    "country": "Argentina",
-    "iso": "ar",
+    "country": ["USA", "Argentina"],
+    "iso": ["us", "ar"],
     "talk_title": "Round table: The journey from the academic lab into global biotech",
     "talk_confirmed": true,
     "photo": "CarlaGimenez.jpg",
+    "confirmed": true
+  },
+  {
+    "first": "Rosario (Charo)",
+    "last": "Cestau",
+    "name": "Rosario (Charo) Cestau",
+    "institution": "Founder & Managing Director, RC STEM Consulting LLC",
+    "country": ["USA", "Argentina"],
+    "iso": ["us", "ar"],
+    "talk_title": "Round table: The journey from the academic lab into global biotech",
+    "talk_confirmed": true,
+    "photo": "RosarioCestau.jpg",
     "confirmed": true
   }
 ]

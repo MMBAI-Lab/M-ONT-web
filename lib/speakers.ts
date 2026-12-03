@@ -5,8 +5,9 @@ export type Speaker = {
   last: string;
   name: string;
   institution: string;
-  country: string;
-  iso: string;
+  /** One country, or several (paired index-by-index with `iso`). */
+  country: string | string[];
+  iso: string | string[];
   talk_title: string;
   talk_confirmed: boolean;
   photo: string | null;
